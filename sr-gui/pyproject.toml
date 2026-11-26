@@ -1,0 +1,16 @@
+[project]
+name = "sr-gui"
+version = "0.1.0"
+description = "Gradio GUI for Kandinsky ImageSR 2.0 image upscaling"
+requires-python = ">=3.10"
+dependencies = [
+    "gradio>=5.0",
+    "torch==2.10.0",
+    "kandinsky-image-sr",
+]
+
+[tool.uv.sources]
+kandinsky-image-sr = { path = "../kandinsky-image-sr", editable = true }
+
+[tool.uv]
+package = false
